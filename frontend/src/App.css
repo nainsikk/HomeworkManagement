@@ -1,7 +1,5 @@
-
 #root {
   width: 100%;
-  margin: 0 auto;
 }
 
 body {
@@ -10,10 +8,11 @@ body {
   background-color: #f4f6fb;
 }
 
-h1 {
-  color: #26345c;
+.app {
+  display: flex;
+  min-height: 100vh;
 }
 
-p {
-  color: #555;
+.main-content {
+  padding: 40px;
 }
